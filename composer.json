@@ -1,0 +1,21 @@
+{
+    "name": "denkaviart/dotenv",
+    "description": "Simple dotenv library",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Denkaviart\\Dotenv\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "denka",
+            "email": "denkaviart.contactme@proton.me"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.2"
+    }
+}
